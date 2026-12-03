@@ -1,0 +1,66 @@
+{
+  "app": {
+    "name": "Berantas Web Ilegal (Indo)",
+    "tagline": "Cek apakah website kamu ikut terseret traffic ilegal."
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "guide": "Panduan"
+  },
+  "scan": {
+    "title": "Scan website",
+    "inputLabel": "Alamat website",
+    "inputPlaceholder": "contoh: https://kampus.ac.id",
+    "inputHelper": "Masukkan satu alamat yang kamu miliki atau kelola.",
+    "submit": "Mulai scan",
+    "submitting": "Sedang memeriksa..."
+  },
+  "status": {
+    "root": "Website utama",
+    "flagged": "Perlu diperiksa",
+    "related": "Terkait",
+    "pending": "Menunggu"
+  },
+  "result": {
+    "title": "Hasil scan",
+    "empty": "Belum ada hasil.",
+    "scannedAt": "Dipindai pada {date}",
+    "depth": "Kedalaman {depth}",
+    "signal": "Sinyal: {signal}",
+    "count": "{count} domain ditemukan"
+  },
+  "export": {
+    "button": "Unduh hasil (.txt)",
+    "fileName": "hasil-scan-{date}.txt"
+  },
+  "tips": {
+    "title": "Langkah yang bisa kamu lakukan",
+    "update": "Perbarui CMS, plugin, dan tema ke versi terbaru.",
+    "password": "Ganti password akun admin dan aktifkan verifikasi dua langkah.",
+    "host": "Hubungi penyedia hosting dan minta audit keamanan.",
+    "report": "Laporkan lewat jalur resmi. Jangan menindak situs lain sendiri.",
+    "backup": "Simpan bukti dan hasil scan sebelum mengubah apa pun."
+  },
+  "disclaimer": {
+    "indicator": "Hasil ini adalah indikator, bukan keputusan hukum."
+  },
+  "theme": {
+    "label": "Tema",
+    "light": "Terang",
+    "dark": "Gelap"
+  },
+  "locale": {
+    "label": "Bahasa",
+    "id": "Bahasa Indonesia",
+    "en": "English"
+  },
+  "errors": {
+    "invalidUrl": "Alamat tidak valid. Gunakan http atau https tanpa port.",
+    "blockedAddress": "Alamat ini tidak diizinkan untuk diperiksa.",
+    "timeout": "Website tidak merespons tepat waktu.",
+    "tooLarge": "Respons website terlalu besar untuk diperiksa.",
+    "rateLimited": "Terlalu banyak permintaan. Coba lagi sebentar lagi.",
+    "generic": "Terjadi kesalahan. Coba lagi."
+  }
+}

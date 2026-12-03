@@ -1,0 +1,232 @@
+# =============================================================================
+# .gitignore — Berantas Web Ilegal (Indo) scanner
+# Stack: Next.js (App Router), TypeScript, Tailwind CSS, Vercel, pnpm
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Dependencies
+# -----------------------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnpm-store/
+
+# Lockfiles: pnpm-lock.yaml is committed (CI uses --frozen-lockfile).
+# Other lockfiles are ignored to keep one source of truth.
+package-lock.json
+yarn.lock
+bun.lock
+bun.lockb
+
+# -----------------------------------------------------------------------------
+# Build output and caches
+# -----------------------------------------------------------------------------
+# Next.js
+.next/
+out/
+next-env.d.ts
+.turbo/
+
+# Vercel
+.vercel/
+
+# Generic build output
+build/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Caches
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.prettiercache
+.swc/
+
+# -----------------------------------------------------------------------------
+# Environment and secrets (critical)
+# -----------------------------------------------------------------------------
+# Ignore every env file. Only the template is tracked.
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+secrets/
+credentials/
+.secrets
+service-account*.json
+*-credentials.json
+
+# Vercel local linking and env pulls
+.env*.local
+
+# -----------------------------------------------------------------------------
+# Tests and coverage
+# -----------------------------------------------------------------------------
+coverage/
+.nyc_output/
+*.lcov
+junit.xml
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+.vitest/
+
+# -----------------------------------------------------------------------------
+# Logs and runtime dumps
+# -----------------------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+*.pid
+*.seed
+*.pid.lock
+heapdump-*.heapsnapshot
+*.cpuprofile
+
+# -----------------------------------------------------------------------------
+# Scan output and user data (privacy)
+# -----------------------------------------------------------------------------
+# Exported scan results can contain third-party domains. Keep them local.
+scan-results/
+exports/
+*.scan.txt
+hasil-scan-*.txt
+scan-results-*.txt
+# Local databases or fixtures that may contain real data
+*.sqlite
+*.sqlite3
+*.db
+data/local/
+fixtures/real/
+
+# -----------------------------------------------------------------------------
+# Temporary and scratch files
+# -----------------------------------------------------------------------------
+tmp/
+temp/
+scratch/
+.scratch/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------------------------------------
+# TypeScript and tooling
+# -----------------------------------------------------------------------------
+# Keep tsconfig.json and tsconfig.*.json tracked; ignore local overrides only.
+tsconfig.local.json
+
+# -----------------------------------------------------------------------------
+# Editors and IDEs
+# -----------------------------------------------------------------------------
+# VS Code: track shared settings, ignore personal ones
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Vim / Neovim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+
+# Emacs
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-workspace
+
+# -----------------------------------------------------------------------------
+# Operating system files
+# -----------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.Trash-*
+.nfs*
+
+# -----------------------------------------------------------------------------
+# Deployment and infrastructure
+# -----------------------------------------------------------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+.serverless/
+.dynamodb/
+
+# -----------------------------------------------------------------------------
+# AI and agent tooling local state
+# -----------------------------------------------------------------------------
+# Track AGENTS.md and CLAUDE.md. Ignore local agent scratch state.
+.claude/settings.local.json
+.claude/*.local.*
+.cursor/
+.aider*
+.codex/
+
+# -----------------------------------------------------------------------------
+# Misc
+# -----------------------------------------------------------------------------
+# Storybook
+storybook-static/
+
+# Sentry / error tooling local config
+.sentryclirc
+
+# Generated favicons or screenshots from local testing
+screenshots/local/

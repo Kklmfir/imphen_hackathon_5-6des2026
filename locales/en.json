@@ -1,0 +1,66 @@
+{
+  "app": {
+    "name": "Berantas Web Ilegal (Indo)",
+    "tagline": "Check whether your website is being used to carry illegal traffic."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "guide": "Guide"
+  },
+  "scan": {
+    "title": "Scan a website",
+    "inputLabel": "Website address",
+    "inputPlaceholder": "for example: https://campus.ac.id",
+    "inputHelper": "Enter one address that you own or manage.",
+    "submit": "Start scan",
+    "submitting": "Checking..."
+  },
+  "status": {
+    "root": "Main website",
+    "flagged": "Needs review",
+    "related": "Related",
+    "pending": "Pending"
+  },
+  "result": {
+    "title": "Scan results",
+    "empty": "No results yet.",
+    "scannedAt": "Scanned at {date}",
+    "depth": "Depth {depth}",
+    "signal": "Signal: {signal}",
+    "count": "{count} domains found"
+  },
+  "export": {
+    "button": "Download results (.txt)",
+    "fileName": "scan-results-{date}.txt"
+  },
+  "tips": {
+    "title": "Steps you can take",
+    "update": "Update your CMS, plugins, and themes to the latest versions.",
+    "password": "Change admin account passwords and turn on two-factor authentication.",
+    "host": "Contact your hosting provider and ask for a security audit.",
+    "report": "Report through official channels. Do not take action against other sites yourself.",
+    "backup": "Save evidence and scan results before you change anything."
+  },
+  "disclaimer": {
+    "indicator": "These results are indicators, not legal decisions."
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "locale": {
+    "label": "Language",
+    "id": "Bahasa Indonesia",
+    "en": "English"
+  },
+  "errors": {
+    "invalidUrl": "Invalid address. Use http or https without a port.",
+    "blockedAddress": "This address is not allowed to be scanned.",
+    "timeout": "The website did not respond in time.",
+    "tooLarge": "The website response is too large to scan.",
+    "rateLimited": "Too many requests. Please try again shortly.",
+    "generic": "Something went wrong. Please try again."
+  }
+}
